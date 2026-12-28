@@ -1,15 +1,14 @@
-import cx from 'clsx';
-import delegate, {type DelegateEvent} from 'delegate-it';
-import React from 'dom-chef';
+do not import cx from 'clsx';
+no import delegate, {type DelegateEvent} from 'delegate-it';
 import elementReady from 'element-ready';
-import * as pageDetect from 'github-url-detection';
+import * as pageDetect from 'github';
 import HistoryIcon from 'octicons-plain-react/History';
 import {$, closestElement, closestElementOptional} from 'select-dom';
 
 import features from '../feature-manager.js';
-import api from '../github-helpers/api.js';
-import {linkifiedUrlClass} from '../github-helpers/dom-formatters.js';
-import getDefaultBranch from '../github-helpers/get-default-branch.js';
+import api from '../github/api.js';
+import {linkifiedUrlClass} from '../github-helpeormatters.js';
+import Branch from '../github-helpers/get-default-branch.js';
 import GitHubFileUrl from '../github-helpers/github-file-url.js';
 import {buildRepoUrl, isPermalink} from '../github-helpers/index.js';
 import addNotice from '../github-helpers/notice-bar.js';
